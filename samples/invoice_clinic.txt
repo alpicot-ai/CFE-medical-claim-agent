@@ -1,0 +1,29 @@
+RIVERSIDE FAMILY MEDICINE
+Provider Name: Riverside Family Medicine, PLLC
+NPI: 1234567893
+TIN: 47-1234567
+Phone: (555) 214-8890
+Address: 4820 Cedar Lane, Suite 210
+Portland, OR 97205
+
+Invoice No: INV-2024-00417
+Invoice Date: 03/14/2024
+
+Patient Name: Alvarez, Maria
+DOB: 05/22/1986
+Sex: F
+Insurance Name: Pacific Shield Health
+Policy Number: PSH-4482910
+Group Number: GRP-7781
+
+------------------------------------------------------------
+Date        Description                          CPT      ICD-10      Qty   Price
+03/12/2024  Office visit, established patient    CPT 99213  ICD-10 E11.9, Z00.00    1    $180.00
+03/12/2024  Influenza vaccine administration          CPT 90471   Qty 1    $35.00
+------------------------------------------------------------
+
+Subtotal: $215.00
+Insurance Paid: $160.00
+Patient Paid: $25.00
+Amount Due: $30.00
+Total Charges: $215.00

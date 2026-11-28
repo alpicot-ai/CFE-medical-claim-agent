@@ -1,0 +1,28 @@
+CLEARWATER REGIONAL HOSPITAL - OUTPATIENT BILLING
+Provider Name: Clearwater Regional Hospital
+NPI: 1982366753
+TIN: 82-4471188
+Phone: (305) 555-0142
+Address: 900 Bayfront Blvd
+Miami, FL 33131
+
+Invoice Number: #CRH-88123
+Date of Invoice: 2024-06-02
+
+Patient Name: Okafor, Daniel
+DOB: 11/03/1975
+Sex: M
+Payer: Atlantic Mutual Health Plan
+Member ID: AM-773451
+Group No: GP-2234
+
+------------------------------------------------------------
+Service lines:
+06/01/2024  Laboratory test - comprehensive metabolic panel  CPT 80053  ICD-10 E11.9  Qty 1  $58.00
+06/01/2024  Emergency department visit, level 3              CPT 99284  ICD-10 S93.401A, R07.9  Qty 1  $420.00
+------------------------------------------------------------
+
+Insurance Payment: $250.00
+Patient Payment: $0.00
+Balance Due: $228.00
+Total Charges: $478.00
